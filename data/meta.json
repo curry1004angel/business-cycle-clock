@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-18T19:46:52+00:00",
-  "rows": 622,
-  "last_month": "2026-10-31",
+  "updated_at": "2026-12-04T07:40:17+00:00",
+  "rows": 623,
+  "last_month": "2026-11-30",
   "columns": [
     "sp500",
     "sentiment",
